@@ -19,5 +19,46 @@ After the change was confirmed, the password was changed with `passwd root` and 
 Source: `https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/`
 
 ***
+Setting up the networks:
 
-Words
+vyOS adapters were changed to `Net 1 = WAN` `Net 2 = LAN`
+
+vyOS password was changed with `set system login user [username] authentication plaintext-password [password]`
+
+![image](https://user-images.githubusercontent.com/70814400/215357937-9b80ffb1-448e-4108-b315-2336f194fba9.png)
+
+
+
+On the Xubuntu boxes, new admin accounts were created with useradd and usermod -aG sudo
+
+Champuser was then deleted with sudo deluser champuser
+
+Xubuntu WAN and LAN had their network adapters changed to the WAN and LAN respectively. 
+
+Then the network settings were changed according to the network assignment spreadsheet.
+
+![image](https://user-images.githubusercontent.com/70814400/215356148-1956c888-5b84-4a0d-bae5-b3e28885b935.png)
+
+
+![image](https://user-images.githubusercontent.com/70814400/215356125-b989faf5-f495-4018-b756-e6968d256a39.png)
+
+Connectivty was checked with the ping command to 1.1.1.1
+
+![image](https://user-images.githubusercontent.com/70814400/215356645-0718580c-a5ae-44de-ad0d-b8b5d73a3126.png)
+
+WEB01 networking:
+
+Network adapter 1 was switched to LAN
+
+Settings were changed with `nmtui` according to the network assignment spreadsheet
+
+hostname was changed with `hostnamectl set-hostname my.new-hostname.server`
+
+then the /etc/hosts file was modified with `sudo vim /etc/hosts`
+
+![image](https://user-images.githubusercontent.com/70814400/215358278-a3e372d4-2229-44d8-b7e4-331277780278.png)
+
+
+![image](https://user-images.githubusercontent.com/70814400/215358150-59869290-83c3-4f69-bacb-1851ab92d7e2.png)
+
+
