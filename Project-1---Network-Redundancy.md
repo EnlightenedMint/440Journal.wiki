@@ -61,4 +61,6 @@ then the /etc/hosts file was modified with `sudo vim /etc/hosts`
 
 ![image](https://user-images.githubusercontent.com/70814400/215358150-59869290-83c3-4f69-bacb-1851ab92d7e2.png)
 
+---
 
+Port forwarding and 2FA: 
