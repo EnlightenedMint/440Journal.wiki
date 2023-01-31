@@ -27,6 +27,7 @@ vyOS password was changed with `set system login user [username] authentication 
 
 ![image](https://user-images.githubusercontent.com/70814400/215357937-9b80ffb1-448e-4108-b315-2336f194fba9.png)
 
+![image](https://user-images.githubusercontent.com/70814400/215623005-b820c3f5-de03-479e-b4c6-086d9af147da.png)
 
 
 On the Xubuntu boxes, new admin accounts were created with useradd and usermod -aG sudo
@@ -64,3 +65,18 @@ then the /etc/hosts file was modified with `sudo vim /etc/hosts`
 ---
 
 Port forwarding and 2FA: 
+
+vyOS 1 + 2 - 
+
+`set nat destination rule 5 description "HTTP to WEB01 v WAN"`
+`set nat destination rule 5 destination port 80`
+`set nat destination rule 5 inbound-interface eth0`
+`set nat destination rule 5 protocol tcp`
+`set nat destination rule 5 tranlation address 10.0.5.100`
+`set nat des.... translation port 80`
+
+![image](https://user-images.githubusercontent.com/70814400/215624387-5cad109e-2a0e-46a8-b182-1c88d6ddb950.png)
+
+WEB01 2FA:
+
+[Instructions for CentOS7](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
