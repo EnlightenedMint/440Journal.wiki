@@ -64,6 +64,9 @@ then the /etc/hosts file was modified with `sudo vim /etc/hosts`
 
 ---
 
+APACHE INSTALL ON WEB: https://github.com/EnlightenedMint/TJ/wiki/Apache-Installation-and-Firewall-config
+---
+
 Port forwarding and 2FA: 
 
 vyOS 1 + 2 - 
