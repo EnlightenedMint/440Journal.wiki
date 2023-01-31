@@ -80,3 +80,7 @@ vyOS 1 + 2 -
 WEB01 2FA:
 
 [Instructions for CentOS7](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
+
+VRRP: 
+
+https://docs.vyos.io/en/latest/configuration/highavailability/index.html
