@@ -9,3 +9,11 @@ Installed Apache same as web01 but changed index site.
 Added the OPT to both vyOS VMs:
 
 ![image](https://user-images.githubusercontent.com/70814400/217143031-c7b97bca-fb34-40b2-8fca-59696165ad2d.png)
+
+VYOS 1:
+
+![image](https://user-images.githubusercontent.com/70814400/217144269-974181a4-6dac-4f54-ad02-f8324e006735.png)
+
+VYOS 2: 
+
+![image](https://user-images.githubusercontent.com/70814400/217144299-f473f0f0-c540-431b-bf84-eef56cdf06bc.png)
