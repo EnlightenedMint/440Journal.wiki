@@ -24,9 +24,12 @@ VYOS 2:
 
 ![image](https://user-images.githubusercontent.com/70814400/217147025-ff41137d-189b-4199-8a69-dcdd8b1782ad.png)
 
--
+--
 
 Setting up the HA boxes:
 
 Set up the networking using netplan on both boxes according to network sheet. Netplan instructions here: https://github.com/EnlightenedMint/TJ265/wiki/Docker-v--Ubuntu
 
+Set up keepalive on the HA boxes:
+
+https://www.learnitguide.net/2021/11/configure-ha-cluster-using-keepalived.html
