@@ -33,3 +33,8 @@ Set up the networking using netplan on both boxes according to network sheet. Ne
 Set up keepalive on the HA boxes:
 
 https://www.learnitguide.net/2021/11/configure-ha-cluster-using-keepalived.html
+
+
+***
+
+Config Files:
