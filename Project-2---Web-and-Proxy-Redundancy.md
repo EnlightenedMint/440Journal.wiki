@@ -40,3 +40,5 @@ https://www.learnitguide.net/2021/11/configure-ha-cluster-using-keepalived.html
 Config Files:
 
 VYOS 1: https://github.com/EnlightenedMint/440Journal/blob/main/VYOS1Proj2
+
+VYOS 2: https://github.com/EnlightenedMint/440Journal/blob/main/VYOS2Proj2
