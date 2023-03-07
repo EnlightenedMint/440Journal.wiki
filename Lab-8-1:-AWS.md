@@ -122,7 +122,7 @@ On the Instances screen, you can view the status of the launch. It takes a short
 
 It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
 
-Submit Screenshot: Showing instance running in EC2 Console
+**Submit Screenshot: Showing instance running in EC2 Console**
 
 Step 4: Connect to your instance
 There are several ways to connect to your Linux instance. For more information, see [Connect to your Linux instanceLinks to an external site.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html).
@@ -134,7 +134,7 @@ Note:
 
 if using PUTTY, you may need to convert your .pem file to a .ppk file - you can do this with puttygen.exe
 Also, OpenSSH can (and may already) be installed in Windows 10 - so you can try the ssh command with the .pem file from a powershell terminal
-Submit: Screenshot showing successful connection
+**Submit: Screenshot showing successful connection**
 
 Step 5: Clean up your instance
 After you've finished with the instance that you created for this tutorial, you should clean up by terminating the instance. 
@@ -154,4 +154,4 @@ Choose Yes, Terminate when prompted for confirmation.
 
 Amazon EC2 shuts down and terminates your instance. After your instance is terminated, it remains visible on the console for a short while, and then the entry is deleted.
 
-Submit: Screenshot showing instance terminated in EC2 console
+**Submit: Screenshot showing instance terminated in EC2 console**
