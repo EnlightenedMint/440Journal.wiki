@@ -18,8 +18,8 @@ Type `wg pubkey < privatekey > publickey` to generate the public key and save it
 
 Wireguard Config:  
 Wireguard interface set:  `sudo ip link add wg0 type wireguard`  
-Wireguard add IP: `sudo ip addr add 10.0.101.1/24 dev wg0`  
+Wireguard add IP: `sudo ip addr add 10.0.101.1/32 dev wg0`  
 Set key: `sudo wg set wg0 private-key /etc/wireguard/privatekey listen-port 51900`  
 Wireguard up: `sudo ip link set wg0 up`  
 
-For Xubuntu do same but change IP to 10.0.101.2/24
+For Xubuntu do same but change IP to 10.0.101.2/32
