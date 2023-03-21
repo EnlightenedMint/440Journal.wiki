@@ -38,3 +38,6 @@ Inbound Rules on AWS:
 Edit the security group you assigned to your ubuntu instance  
 Add Custom Inbound UDP rule to allow port 51900  
 Add ICMP Inbound Rule to allow (if it doesn’t exist already)  
+
+Save Configs on both machines:  
+`wg showconf wg0 | tee /etc/wireguard/wg0.conf` - This will take the current wireguard config for wg0 and save it as a config file  
