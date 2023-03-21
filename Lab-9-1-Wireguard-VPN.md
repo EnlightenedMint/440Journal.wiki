@@ -65,4 +65,6 @@ turn on forwarding on both xubuntu-wan and aws-ubuntu
 sysctl -w net.ipv4.ip_forward=1  
 sysctl -p  
 
+**Wireguard down and up***
+
 From AWS-Ubuntu - curl to a web server inside the SEC-440 network  
