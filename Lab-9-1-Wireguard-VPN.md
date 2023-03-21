@@ -4,6 +4,11 @@ t2 micro
 default instance details  
 Create a key and save it to xubuntulan  
 
+Wireguard Install (on xubuntu-lan + AWS-Ubuntu):  
+`sudo apt-get update`  
+`sudo apt-get install wireguard`  
+
+
 Keypair:  
 SSH in to the AWS Ubuntu instance with key.  
 Type `sudo -i` to switch to the root user.  
