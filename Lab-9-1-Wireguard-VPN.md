@@ -1,3 +1,9 @@
+Access the AWS Academy Learner Lab Console:  
+Launch a Ubuntu 22.04 Free-Tier Instance  
+t2 micro  
+default instance details  
+Create a key and save it to xubuntulan  
+
 Keypair:  
 SSH in to the AWS Ubuntu instance with key.  
 Type `sudo -i` to switch to the root user.  
