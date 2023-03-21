@@ -50,4 +50,19 @@ SSH from AWS to Xubuntu
 Install and configure apache on AWS-Ubuntu and have it listen on port 8080  
 xubuntu-lan to aws-peer over an arbitrary port  
 AWS-Ubuntu to web via xubuntu-lan forwarding  
+on aws, edit wg0.conf to include another (don’t remove the 10.0.101.2/32)  allowed IP network (either 10.0.6.0/24  or 10.0.5.0/24 - depending on where the SEC-440 net web server is located)  
+
+on xubuntu-lan and aws-ubunti you need to  create “post up” and “post  down” rules in your wg0.conf  
+
+These are iptables rules that allow the server to forward packets with Postrouting NAT (basically NAT’ing for the internal network.   
+
+Something like the following should go into the wg0.conf file in the Interface section - but make sure that the correct interface is named as the postrouting outbound interface (-o in the POSTROUTING command)  
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o ens162 -j MASQUERADE  
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o ens162 -j MASQUERADE  
+  
+turn on forwarding on both xubuntu-wan and aws-ubuntu  
+sysctl -w net.ipv4.ip_forward=1  
+sysctl -p  
+
 From AWS-Ubuntu - curl to a web server inside the SEC-440 network  
