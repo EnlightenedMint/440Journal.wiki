@@ -41,3 +41,6 @@ Add ICMP Inbound Rule to allow (if it doesn’t exist already)
 
 Save Configs on both machines:  
 `wg showconf wg0 | tee /etc/wireguard/wg0.conf` - This will take the current wireguard config for wg0 and save it as a config file  
+
+Edit wg0.conf to add IP addr:  
+Change in VI: `Address = 10.0.x.x` under Interface  
