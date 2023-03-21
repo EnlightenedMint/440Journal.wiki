@@ -23,3 +23,13 @@ Set key: `sudo wg set wg0 private-key /etc/wireguard/privatekey listen-port 5190
 Wireguard up: `sudo ip link set wg0 up`  
 
 For Xubuntu do same but change IP to 10.0.101.2/32
+
+Set peers:
+
+AWS-Ubuntu:  
+copy text of public xubuntu-lan public key (example pubkey below) on aws paste the key in.  
+`wg set wg0 peer CHOgWp7S4aBVvdk/8pYac9nfTYqvjWTVJLnupOHaulM= allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900`
+
+XUbuntu:  
+copy text of aws wireguard public key  on xubuntu-lan do the same (example pubkey below)  
+`wg set wg0 peer tBsGnPUqj7LaB9xZBrJ4905I6Rj0qioINpUagBW0418= allowed-ips 10.0.101.1/32 endpoint ec2-3-88-197-168.compute-1.amazonaws.com:51900` 
