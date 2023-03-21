@@ -44,3 +44,10 @@ Save Configs on both machines:
 
 Edit wg0.conf to add IP addr:  
 Change in VI: `Address = 10.0.x.x` under Interface  
+
+Tests:  
+SSH from AWS to Xubuntu  
+Install and configure apache on AWS-Ubuntu and have it listen on port 8080  
+xubuntu-lan to aws-peer over an arbitrary port  
+AWS-Ubuntu to web via xubuntu-lan forwarding  
+From AWS-Ubuntu - curl to a web server inside the SEC-440 network  
