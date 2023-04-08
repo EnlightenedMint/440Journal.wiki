@@ -76,3 +76,7 @@ Run the app:
 python3 webapp.py  
 Open local Firefox and browse to https://127.0.0.1:5000/  
 Should see the JSON content of the users github profile!  
+
+REFLECTION:
+
+qwert
